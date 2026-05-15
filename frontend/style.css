@@ -1,0 +1,26 @@
+body {
+
+  background: #111;
+
+  color: white;
+
+  font-family: Arial;
+
+  padding: 20px;
+}
+
+.card {
+
+  background: #222;
+
+  padding: 20px;
+
+  margin-bottom: 20px;
+
+  border-radius: 10px;
+}
+
+pre {
+
+  white-space: pre-wrap;
+}

@@ -1,0 +1,15 @@
+{
+  "name": "linux-monitor",
+  "version": "1.0.0",
+  "description": "Linux Monitoring Dashboard",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "node src/app.js"
+  },
+  "author": "Leonardo",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2"
+  }
+}
